@@ -1,0 +1,13 @@
+{
+  "name": "CodeLens",
+  "title": "Review Python readability without executing it",
+  "fields": [
+    "Python source"
+  ],
+  "sample": [
+    "def double(value):\n    return value * 2"
+  ],
+  "unit": "",
+  "source": "Synthetic teaching examples only. Metrics do not measure real-world performance.",
+  "kind": "class"
+}
